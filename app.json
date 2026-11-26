@@ -1,0 +1,33 @@
+{
+  "id": "locust",
+  "recipe": "locust-v1",
+  "version": "2.47.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-locust#readme",
+  "official": "https://github.com/locustio/locust",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Locust",
+      "auth": "Locust contributors",
+      "descript": "Run Python HTTP load-test scenarios and inspect response statistics in a web dashboard.",
+      "important": "Web dashboard on port 19173. Use it on a restricted network and test authorized targets.",
+      "release_note": "First TOS release with a built-in local example and a read-only custom test directory."
+    },
+    "zh-cn": {
+      "name": "Locust",
+      "auth": "Locust contributors",
+      "descript": "运行用 Python 编写的 HTTP 负载测试，在网页面板查看请求和响应统计。",
+      "important": "网页面板使用 19173 端口。请限制访问，并仅测试已授权的服务。",
+      "release_note": "首次发布 TOS 版本，附带本地示例，并支持从只读目录载入自定义场景。"
+    },
+    "zh-hk": {
+      "name": "Locust",
+      "auth": "Locust contributors",
+      "descript": "執行以 Python 編寫的 HTTP 負載測試，並在網頁面板查看請求和回應統計。",
+      "important": "網頁面板使用 19173 連接埠。請限制存取，並僅測試已獲授權的服務。",
+      "release_note": "首次發佈 TOS 版本，隨附本機範例，並支援從唯讀目錄載入自訂情境。"
+    }
+  }
+}
